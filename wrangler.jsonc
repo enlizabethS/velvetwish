@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "velvetwish",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-09-24",
+
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  },
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "velvetwish-db",
+      "database_id": "5032355e-2894-4b78-9d74-50affa8ab176",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  "vars": {
+    "APP_URL": "https://velvetwish.lizastepura43.workers.dev",
+    "TELEGRAM_BOT_USERNAME": "VelvetWishAPP_Bot"
+  }
+}

@@ -1,0 +1,4 @@
+# Optional notifications
+RESEND_API_KEY=
+RESEND_FROM=VelvetWish <wish@your-domain.com>
+TELEGRAM_BOT_TOKEN=
